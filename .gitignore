@@ -32,6 +32,11 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
+
+# Firebase
+functions/lib/
+.firebase/
 
 # typescript
 *.tsbuildinfo
